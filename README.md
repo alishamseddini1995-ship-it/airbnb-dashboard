@@ -6,6 +6,7 @@ One of my first Power BI projects: where should you buy a vacation home,
 🏔 Big Bear or 🌵 Joshua Tree, and is Airbnb better than long-term rent?
 
 **Data:** [Kaggle](https://www.kaggle.com/datasets/computingvictor/zillow-market-analysis-and-real-estate-sales-data): 7,397 Airbnb listings (2019–2022) + 350 Zillow homes for sale
+
 **Tools:** Power BI · Power Query · DAX
 
 ## 🧹 What I Had to Fix
